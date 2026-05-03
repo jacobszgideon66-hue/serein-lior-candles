@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serein & Lior | Handmade Sacred Candles</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="glass-nav">
+            <div class="nav-container">
+                <img src="https://static.wixstatic.com/media/fb664e_67c4e5781a5c4f24afca4b25687a4a98~mv2.png/v1/fill/w_134,h_46,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/fb664e_67c4e5781a5c4f24afca4b25687a4a98~mv2.png" alt="Serein & Lior" class="nav-logo">
+                <div class="nav-links">
+                    <a href="#collections">The Collections</a>
+                    <a href="#safety">Safety & Care</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="nav-actions">
+                    <div class="cart-btn" onclick="toggleCart()">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span id="cart-count">0</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="hero-content">
+            <div class="hero-text-box">
+                <span class="hero-subtitle">Handmade in South Africa</span>
+                <h1>Godly Light. <br><em>Deep Peace.</em></h1>
+                <p>Artisanal candles crafted to heal the soul and brighten your sacred space.</p>
+                <div class="hero-btns">
+                    <a href="#collections" class="btn-primary-lg">Shop Collection</a>
+                    <a href="#story" class="btn-outline-lg">Our Story</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="collections" class="collection-section">
+            <div class="container">
+                <div class="section-intro">
+                    <h2>THE GODLY LIGHT COLLECTION</h2>
+                    <p>Select a companion for your spiritual journey.</p>
+                </div>
+                <!-- Products will be injected here by script.js -->
+                <div class="product-grid" id="product-grid"></div>
+            </div>
+        </section>
+
+        <section id="safety" class="safety-bright">
+            <div class="container">
+                <div class="safety-wrap">
+                    <h2><i class="fa-solid fa-shield-halved"></i> Safety & Sacred Care</h2>
+                    <div class="safety-grid">
+                        <div class="safety-item">
+                            <h3>Vigilance</h3>
+                            <p>Never leave a flame unattended. Keep within sight and away from flammable objects like curtains or books.</p>
+                        </div>
+                        <div class="safety-item">
+                            <h3>Environment</h3>
+                            <p>Burn on heat-resistant surfaces only. Keep away from drafts, open windows, children, and pets.</p>
+                        </div>
+                        <div class="safety-item">
+                            <h3>Maintenance</h3>
+                            <p>Trim wicks to 5mm before every use. Do not burn for more than 4 hours to prevent glass/wax overheating.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-footer">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-box">
+                        <h3>Connect with Us</h3>
+                        <p><i class="fa-solid fa-phone"></i> +27 82 504 5884</p>
+                        <p><i class="fa-solid fa-phone"></i> +27 61 506 1098</p>
+                    </div>
+                    <div class="contact-box">
+                        <h3>Email Our Team</h3>
+                        <p><i class="fa-solid fa-envelope"></i> info@sereinlior.co.za</p>
+                        <p><i class="fa-solid fa-envelope"></i> support@sereinlior.co.za</p>
+                        <p><i class="fa-solid fa-envelope"></i> admin@sereinlior.co.za</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Selection</h3>
+            <button class="close-btn" onclick="toggleCart()">&times;</button>
+        </div>
+        <div id="cart-items-list" class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Total:</span>
+                <span id="cart-total-price">R0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="openCheckout()">Finalize Selection</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal-overlay">
+        <div class="modal-card">
+            <h2>Order Details</h2>
+            <form id="order-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <textarea placeholder="Delivery Address in SA" rows="3" required></textarea>
+                <div class="payment-note">Orders are processed via direct confirmation for quality assurance.</div>
+                <button type="submit" class="btn-primary-lg">Place Order</button>
+                <button type="button" class="btn-close-modal" onclick="closeCheckout()">Go Back</button>
+            </form>
+        </div>
+    </div>
+
+    <a href="https://wa.me/27825045884" class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

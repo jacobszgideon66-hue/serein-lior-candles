@@ -1,0 +1,34 @@
+{
+  "name": "serein-lior-candles",
+  "version": "1.0.0",
+  "description": "Premium handmade fragrance candle e-commerce platform. Serein & Lior offers artisanal candles crafted with natural ingredients for spiritual well-being and home ambiance.",
+  "main": "script.js",
+  "scripts": {
+    "start": "live-server",
+    "build": "echo \"Build complete\"",
+    "test": "echo \"Tests will go here\"",
+    "lint": "eslint . --fix"
+  },
+  "keywords": [
+    "candles",
+    "e-commerce",
+    "fragrance",
+    "handmade",
+    "artisanal",
+    "South Africa"
+  ],
+  "author": "Serein & Lior",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/serein-lior/candles.git"
+  },
+  "bugs": {
+    "url": "https://github.com/serein-lior/candles/issues"
+  },
+  "homepage": "https://github.com/serein-lior/candles#readme",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "eslint": "^8.0.0"
+  }
+}
